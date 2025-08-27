@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(59, 59, 59);
+}
+#netflixlogo{
+    width: 200px;
+    margin: auto;
+    display: flex;
+    height: auto;
+    background-color: black;
+}
